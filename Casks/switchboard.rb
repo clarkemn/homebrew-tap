@@ -1,6 +1,6 @@
 cask "switchboard" do
-  version "1.2.0"
-  sha256 "eb2b5df299463fd75d36b5ec57da8f42670cfe2795e6d1bf027e1eb06ed94e0b"
+  version "1.2.1"
+  sha256 "80775e4c93718ba15c757dc4c6ee5b7abe4a4bea3f703e9704327ce9d2fb6c89"
 
   url "https://github.com/clarkemn/switchboard/releases/download/v#{version}/switchboard-#{version}-darwin-arm64.tar.gz"
   name "Switchboard"
